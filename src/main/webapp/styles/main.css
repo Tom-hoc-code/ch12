@@ -1,0 +1,115 @@
+/* ================= Reset cơ bản ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f4f8, #ffffff);
+    color: #333;
+    padding: 40px 20px;
+}
+
+/* ================= Title ================= */
+h1 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    letter-spacing: 1px;
+}
+
+/* ================= Description ================= */
+p {
+    margin: 12px 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* ================= Form ================= */
+form {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+/* Textarea SQL */
+textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 14px;
+    font-family: "Courier New", monospace;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    transition: all 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.4);
+}
+
+/* Button */
+input[type="submit"] {
+    margin-top: 15px;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(45deg, #2980b9, #1c5980);
+    transform: translateY(-2px);
+}
+
+/* ================= SQL Result ================= */
+#sqlResult {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #34495e;
+}
+
+/* ================= Table nếu kết quả là bảng ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background: #3498db;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e1e1e1;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #eaf2fb;
+}

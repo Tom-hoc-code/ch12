@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+    <Resource name="jdbc/Project"
+              auth="Container"
+              type="javax.sql.DataSource"
+              factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://dpg-d3h6a7ali9vc73dshmlg-a.oregon-postgres.render.com:5432/assignmentdb_ch12?sslmode=require"
+              username="huutam"
+              password="O5GOoyMHaGmq67VLf80F1nqSyE8ebyuf"
+              maxActive="20"
+              maxIdle="10"
+              maxWait="10000"/>
+</Context>
+
+
+
+
+
